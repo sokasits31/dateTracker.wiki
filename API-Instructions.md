@@ -13,10 +13,10 @@ Once added to our database, you can make requests to access your data.  You can 
 To request data, the following URL patterns can be used:
 
 ### Request all upcoming events
-* http://localhost:8080/dateTracker/services/events/search/all
+* www.dateTracker.com/dateTracker/services/events/search/all
 
 ### Request by event name
-* http://localhost:8080/dateTracker/services/events/searchbyName/steveSokasits
+* www.dateTracker.com/dateTracker/services/events/searchbyName/SteveSokasits
 
 Successful request will return the following data in JSON format:
 * Event Name
