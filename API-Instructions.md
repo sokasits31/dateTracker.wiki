@@ -18,19 +18,23 @@ To request data the following URL patterns can be used:
 ### Request by event name
 * http://localhost:8080/dateTracker/services/events/searchbyName/steveSokasits
 
-Successful Request will return data in JSON format, for example
-//
-``
-dsa
-``
-''
-//
+Successful request will return the following data in JSON format:
+* Event Name
+* Event Type
+* Event Date
+* Time Until Event
+* Event Length (Great for determining persons age)
+* Next upcoming Event
 
+Here's an example of the JSON response
 
-    The base URL for our weather API is
-
-    https://www.dateTracker.com/????
-
-    Services:
-
-    Request to add event dates:
+```
+{
+"eventName": "Steve's Birthday"
+"eventType": "annual"
+"eventDate": "1972-06-09"
+"timeUntil": "6 Months and 24 Days"
+"eventLenght": "46 Years, 5 Months and 7 Days"
+"nextUpcomingEventDate": "2019-06-09"
+}
+```
