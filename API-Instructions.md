@@ -6,7 +6,7 @@ Now you can easily keep track and access those important dates via website or ap
 Our Service will host the following information related to your event:
 * Event Name
 * Event Date (would be the actual date of the event. For example, a birthday would have a date in the past)
-* Event Type (annual or one time)
+* Event Type ("annual" or "one time")
 
 Once added to our database, you can make requests to access your data.  You can request data for all your events or request data based on event name.  When requesting data, our service will only return upcoming event data (nothing in the past).  If there is an annual event the service will display next occurrence of that event (i.e. the next birthday or anniversary).
 
