@@ -19,7 +19,7 @@ Regular (minimum of weekly) time log/journal/blog/wiki entries documenting progr
 | 11/16/18| Continued working on the search to get the JSON to display successfully. | 3 | |
 | 11/17/18| Continued working on the Add and Delete service to get them to work with the .jsp successfully | 3 | |
 | 11/18/18| Met with Steve and Kia to clean up our code and get everything pushed to github | 3 | |
-            Continued working on the Search Servlet so that it only brings back rows for a specific date range | 3 | | 
+|         | Continued working on the Search Servlet so that it only brings back rows for a specific date range | 3 | | 
 | 11/19/18| Continued working on the search service JSON output so it displays correctly  | 3 | |
 | 11/20/18| Finished cleaning up the Event Service code and made sure all output looks correct | 4 | |
 | 11/21/18| Met with Steve and Kia to finalize code and make sure everything is correct | 1.5 | |
